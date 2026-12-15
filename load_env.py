@@ -41,7 +41,7 @@ if missing_values:
     raise RuntimeError(
         "Missing firmware configuration values: "
         + ", ".join(missing_values)
-        + ". Set them in esp32_nfc_display/.env."
+        + ". Set them in .env."
     )
 
 env.Append(
