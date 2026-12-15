@@ -53,3 +53,7 @@ bool RFManager::transmitSignal(const RFSignal& signal) {
 RFSignal RFManager::getLastSignal() const {
     return _lastSignal;
 }
+
+void RFManager::setLastSignal(const RFSignal& signal) {
+    _lastSignal = signal;
+}

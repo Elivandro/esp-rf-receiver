@@ -1,6 +1,5 @@
 #pragma once
 
-#include <Arduino.h>
 #include <RCSwitch.h>
 
 struct RFSignal {
@@ -22,6 +21,7 @@ public:
     bool checkIncomingSignal();
     bool transmitLastSignal();
     bool transmitSignal(const RFSignal& signal);
+    void setLastSignal(const RFSignal& signal);
     RFSignal getLastSignal() const;
 
 private:
